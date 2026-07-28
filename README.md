@@ -1,5 +1,5 @@
 [README.md](https://github.com/user-attachments/files/30440913/README.md)
-# CODSOFT_TASKSNO1# CODSOFT
+# CODSOFT_TASKSNO1
 
 This repository contains all tasks completed as part of the CodSoft
 internship program. Each task lives in its own folder with a
